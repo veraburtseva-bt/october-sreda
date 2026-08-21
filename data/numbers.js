@@ -18,3 +18,4 @@ const octoberSredaNumbers = {
     }
   ]
 };
+window.octoberSredaNumbers = octoberSredaNumbers;

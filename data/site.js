@@ -23,3 +23,4 @@ const octoberSredaSite = {
     site: 'https://www.bt-comfort.ru/'
   }
 };
+window.octoberSredaSite = octoberSredaSite;

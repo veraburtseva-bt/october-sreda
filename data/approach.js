@@ -21,3 +21,4 @@ const octoberSredaApproach = {
     }
   ]
 };
+window.octoberSredaApproach = octoberSredaApproach;

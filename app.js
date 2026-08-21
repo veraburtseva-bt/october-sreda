@@ -2,12 +2,15 @@
   const app = document.getElementById("app");
   const nav = document.getElementById("nav");
   const footer = document.getElementById("footer");
-  const site = octoberSredaSite;
-  const numbers = octoberSredaNumbers;
-  const approach = octoberSredaApproach;
-  const asset = octoberSredaAsset;
-  const together = octoberSredaTogether;
-  const objects = octoberSredaObjects;
+  const site = window.octoberSredaSite;
+  const numbers = window.octoberSredaNumbers;
+  const approach = window.octoberSredaApproach;
+  const asset = window.octoberSredaAsset;
+  const together = window.octoberSredaTogether;
+  const objects = window.octoberSredaObjects;
+  if (!site || !numbers || !approach || !asset || !together || !objects) {
+    return;
+  }
 
   function el(tag, className, text) {
     const node = document.createElement(tag);

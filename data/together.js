@@ -32,3 +32,4 @@ const octoberSredaTogether = {
     }
   ]
 };
+window.octoberSredaTogether = octoberSredaTogether;
